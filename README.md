@@ -1,6 +1,7 @@
 # Ex08 CAMU Schedule using Bootstrap
 ## Date:19-12-2026
-
+## reg no:26017227
+## name: Pragalya sri T
 ## AIM:
 To design a responsive and visually appealing CAMU Schedule using Bootstrap.
 
